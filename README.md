@@ -243,6 +243,10 @@ Table of Contents
   
   
 ## Garment Reconstruction from Monocular Video
+#### 2026
+[DefO-Flow: Monocular 4D Garment Reconstruction with Shape and Deformation Flows](https://arxiv.org/pdf/2612.03960v1)\
+Yingxuan You, Lilian Welschinger, Ren Li, Federico Stella, Oliver Heinimann, Pascal Fua \
+Arxiv, 2026
 #### 2025
 - [NGD: Neural Gradient Based Deformation for Monocular Garment Reconstruction](https://astonishingwolf.github.io/pages/NGD/) \
 	Soham Dasgupta, Shanthika Naik, Preet Savalia, Sujay Kumar Ingle, Avinash Sharma \
