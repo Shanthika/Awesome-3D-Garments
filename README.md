@@ -190,9 +190,16 @@ Table of Contents
   
 ## Garment Generation
 #### 2026
-- [DiGI: Dierentiable Geometry Images for High-Fidelity Thin-Shell 3D Generation](https://ejshim.github.io/diffgi/) \
+- [Stitched Embeddings: A Unified Latent Space for 3D Garments and 2D Patterns](https://andreus00.github.io/stitchedembeddings/)
+	Andrea Sanchietti, Riccardo Marin, Bharat Lal Bhatnagar, Yuanlu Xu, Gerard Pons-Moll \
+	ECCV, 2026
+- [DiffGI: Differentiable Geometry Images for High-Fidelity Thin-Shell 3D Generation](https://ejshim.github.io/diffgi/) \
   Eungjune Shim, Hansol Lee, and Eunjung Ju \
   ECCV, 2026
+#### 2025
+- [ChatGarment: Garment Estimation, Generation and Editing via Large Language Models(chatgarment.github.io)\
+	Siyuan Bian, Chenghao Xu, Yuliang Xiu, Artur Grigorev, Zhen Liu, Cewu Lu, Michael J. Black, Yao Feng \
+	CVPR, 2025
 #### 2024
 - [DressCode: Autoregressively Sewing and Generating Garments from Text Guidance](https://ihe-kaii.github.io/DressCode/) \
   Kai He, Kaixin Yao, Qixuan Zhang, Jingyi Yu, Lingjie Liu, Lan Xu \
@@ -279,13 +286,26 @@ Arxiv, 2026
   
 
 ## Panel Based Garment Representation
+#### 2026
+- [SwiftTailor: Efficient 3D Garment Generation with Geometry Image Representation](https://qualcomm-ai-research.github.io/SwiftTailor/?utm_source=chatgpt.com)\
+	Phuc Pham, Uy Dieu Tran, Binh-Son Hua, Phong Ha Nguyen \
+	CVPR, 2026
+- [Learning Sewing Patterns via Latent Flow Matching of Implicit Fields](https://cao-cong0.github.io/Learning-Sewing-Patterns-via-Latent-Flow-Matching-of-Implicit-Fields/?utm_source=chatgpt.com) \
+	Cong Cao, Ren Li, Corentin Dumery, Hao Li
+	SIGGRAPH, 2026
 #### 2025
+- [ReWeaver: Towards Simulation-Ready and Topology-Accurate Garment Reconstruction](https://sii-liming.github.io/ReWeaver/?utm_source=chatgpt.com) \
+	Ming Li, Hui Shan, Kai Zheng, Chentao Shen, Siyu Liu, Yanwei Fu, Zhen Chen, Xiangru Huang \
+	CVPR, 2026
+- [GarmentImage: Raster Encoding of Garment Sewing Patterns with Diverse Topologies](https://arxiv.org/pdf/2505.02592)\
+	Yuki Tatsukawa, Anran Qi, I-Chao Shen, Takeo Igarashi
+	SIGGRAPH , 2025
 - [GarmageNet: A Multimodal Generative Framework for Sewing Pattern Design and Generic Garment Modeling](https://dl.acm.org/doi/10.1145/3763271) \
   Siran Li, Ruiyang Liu, Chen Liu, Zhendong Wang, Gaofeng He, Yong-Lu Li, Xiaogang Jin, Huamin Wang \
   ACM Transactions on Graphics (TOG), 2025
 - [Dress-1-to-3: Single Image to Simulation-Ready 3D Outfit with Diffusion Prior and Differentiable Physics](https://arxiv.org/pdf/2502.03449) \
   Xuan Li, Chang Yu, Wenxin Du, Ying Jiang, Tianyi Xie, Yunuo Chen, Yin Yang, Chenfanfu Jiang \
-  ArXiv
+  SIGGRAPH, 2025
 #### 2024
 - [DiffAvatar: Simulation-Ready Garment Optimization with Differentiable Simulation](https://arxiv.org/pdf/2311.12194#page=4.27) \
   Yifei Li, Hsiao-yu Chen, Egor Larionov, Nikolaos Sarafianos, Wojciech Matusik, Tuur Stuyck \
@@ -307,6 +327,10 @@ Arxiv, 2026
   NeurIPS, 2021
 
 ## Clothed Human Reconstruction from Monocular Image/Video 
+#### 2025
+- [DeClotH: Decomposable 3D Cloth and Human Body Reconstruction from a Single Image](https://hygenie1228.github.io/DeClotH/) \
+  Hyeongjin Nam, Donghwan Kim, Jeongtaek Oh, Kyoung Mu Lee \
+  CVPR, 2025
 #### 2024
 - [GarVerseLOD: High-Fidelity 3D Garment Reconstruction from a Single In-the-Wild Image using a Dataset with Levels of Details](https://garverselod.github.io/) \
 	Zhongjin Luo, Haolin Liu, Chenghong Li, Wanghao Du, Zirong Jin, Wanhu Sun, Yinyu Nie, Weikai Chen, Xiaoguang Han \
