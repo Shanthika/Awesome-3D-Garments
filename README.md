@@ -489,6 +489,7 @@ A large-scale dataset of 3D clothes objects with information-rich annotations. T
 ## Garment Manipulation Dataset
 
 ### 1. [VR-Folding](https://huggingface.co/datasets/robotflow/vr-folding) 
+### 2. [Flat'n'Fold: A Diverse Multi-Modal Dataset for Garment Perception and Manipulation](https://cvas-ug.github.io/flat-n-fold?utm_source=chatgpt.com)
 
 
 
